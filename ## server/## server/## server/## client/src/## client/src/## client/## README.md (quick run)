@@ -1,0 +1,25 @@
+# Quick run (local)
+
+
+## 1) Start server
+cd server
+npm install
+node server.js
+# server on http://localhost:3001
+
+
+## 2) Start client
+cd client
+npm install
+npm run dev
+# open Vite url (usually http://localhost:5173)
+
+
+## 3) Test
+Open two different browsers or devices and use interests to match.
+
+
+## Deployment notes
+- Deploy server to Render/Railway/DigitalOcean; set ADMIN_PASS env var.
+- Deploy client to Vercel/Netlify; set VITE_SIGNALING_SERVER env to server URL.
+- For production add a TURN server (coturn) and set credentials in client's iceServers.

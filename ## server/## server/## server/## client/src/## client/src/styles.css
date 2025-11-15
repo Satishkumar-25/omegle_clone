@@ -1,0 +1,7 @@
+body{ font-family: Inter, Arial, sans-serif; margin:0; padding:16px; }
+.container{ max-width:1000px; margin:0 auto }
+.videos{ display:flex; gap:12px }
+.local,.remote{ width:320px; height:240px; background:#000; border-radius:8px }
+.controls{ margin-top:12px; display:flex; gap:8px; align-items:center }
+.chat{ margin-top:12px }
+.messages{ max-height:200px; overflow:auto; border:1px solid #ddd; padding:8px }

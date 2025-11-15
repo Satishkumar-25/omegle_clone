@@ -1,0 +1,3 @@
+FROM instrumentisto/coturn
+COPY turnserver.conf /etc/coturn/turnserver.conf
+CMD ["/usr/bin/turnserver", "-c", "/etc/coturn/turnserver.conf"]
